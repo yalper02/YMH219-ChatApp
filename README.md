@@ -24,3 +24,7 @@ Nesne Tabanlı Programlama (YMH219) dersi kapsamında geliştirilen, **C# WinFor
 ## Ekran Görüntüleri
 ![Sunucu ve Bağlantı](screenshots/01-sunucu-ve-baglanti.png)
 ![Mesajlaşma ve Bağlı İstemciler](screenshots/02-mesajlasma-ve-istemciler.png)
+
+## Öğrenci Bilgileri
+* **Ad Soyad:** Yiğit Alper Ayhan
+* **Öğrenci Numarası:** 250542014
